@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.6] - 2026-09-09
+
+### Changed
+
+- Updated the `author` contact email in `package.json`.
+
 ## [0.1.5] - 2026-09-06
 
 ### Added
@@ -53,6 +59,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Terminal and JSON reporters, health scoring, `--json`, `--ci`, `--category`, `--verbose`, `--no-score` flags.
 - GitHub Actions workflow analysis with cross-file reasoning (e.g. detecting when configured tests never run in CI).
 
+[0.1.6]: https://github.com/Randy-R-code/repo-checkup/releases/tag/v0.1.6
 [0.1.5]: https://github.com/Randy-R-code/repo-checkup/releases/tag/v0.1.5
 [0.1.4]: https://github.com/Randy-R-code/repo-checkup/releases/tag/v0.1.4
 [0.1.3]: https://github.com/Randy-R-code/repo-checkup/releases/tag/v0.1.3
