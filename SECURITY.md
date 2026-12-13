@@ -6,7 +6,7 @@ RepoCheckup is pre-1.0. Only the latest published `0.x` version is supported; pl
 
 ## Reporting a vulnerability
 
-Please report security issues privately using GitHub's private vulnerability reporting on this repository (Security tab → "Report a vulnerability") rather than filing a public issue.
+Please report security issues privately using GitHub's [private vulnerability reporting](https://github.com/Randy-R-code/repo-checkup/security/advisories/new) on this repository (Security tab → "Report a vulnerability") rather than filing a public issue. You should expect an initial response within a few days.
 
 Include, where possible:
 

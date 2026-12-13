@@ -5,6 +5,17 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Security
+
+- Bumped the `vitest` dev dependency to 5.1.2, which moves `vite` and `@vitest/mocker` to patched versions (development-only; nothing in the published package was affected).
+
+### Changed
+
+- Added a weekly Dependabot configuration for npm and GitHub Actions, and a concurrency group on the CI workflow.
+- Linked GitHub's private vulnerability reporting directly from `SECURITY.md`.
+
 ## [0.1.6] - 2026-09-09
 
 ### Changed
